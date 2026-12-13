@@ -27,6 +27,12 @@ MAKERS_KO = {
         "makes": "바이올린, 비올라; 음향 조정과 복원",
         "bio": "한지원(Jake Han)은 2015년부터 LA Violin Shop의 수석 제작자로 일하며 음향 조정과 명기 복원을 맡고 있다. 미국 바이올린 협회(VSA) 콩쿠르에서 2022년 바이올린 음향 은메달, 2022년 비올라와 2018년 바이올린 음향 부문 공로상을 받았다. 그의 악기는 전문 연주자와 상급 연주자들이 사용한다.",
     },
+    "in-kyu-hwang": {
+        "city": "뉴턴, 매사추세츠", "country": "미국",
+        "makes": "바이올린, 비올라, 첼로 복원",
+        "photo_credit": "사진 — Carriage House Violins 제공",
+        "bio": "한국에서 자란 In-Kyu Hwang은 프랑스 미르쿠르 제작학교를 다룬 다큐멘터리를 보고 이 길에 들어섰다. 1998년 광주에서 Hye Dyung Kim 문하에서 도제 수업을 시작했고, 이후 독일 미텐발트 바이올린 제작학교에서 공부해 2007년 졸업했으며, 2010년 독일의 바이올린 제작 마이스터(Geigenbaumeister) 자격을 취득했다. 베를린의 안톤 필라르 공방에서 안드레아스 폰 니더호이저른 밑에서 복원가로 일하며 베를린 필하모닉 단원들의 악기를 다루었고, 2010년부터는 로스앤젤레스의 한스 바이스하르 공방에서 수석 복원가로 일하며 게오르크 에팅거에게 배웠다. 2015년 매사추세츠주 뉴턴의 Carriage House Violins에 합류해 2018년부터 공방·복원 책임자를 맡고 있다.",
+    },
     "jinwook-hong": {
         "name_ko": "홍진욱",
         "city": "크레모나", "country": "이탈리아",
@@ -221,6 +227,8 @@ T = {
     "kind_instruments": "악기 제작",
     "kind_bows": "활 제작",
     "kind_both": "악기 · 활 제작",
+    "kind_restoration": "수리 · 복원",
+    "restoration": "복원",
     # dealers
     "dealers_title": "딜러 — K-Lutherie",
     "dealers_desc": "한국 제작자의 악기를 취급하는 상점과 공방.",

@@ -42,6 +42,8 @@ T = {
     "kind_instruments": "Instruments",
     "kind_bows": "Bows",
     "kind_both": "Instruments & bows",
+    "kind_restoration": "Repair & restoration",
+    "restoration": "Restoration",
     "dealers_title": "Dealers — K-Lutherie",
     "dealers_desc": "Shops and ateliers that carry work by Korean makers.",
     "dealers_lede": "Shops and ateliers that carry work by the makers listed here. Listing is a standing relationship, not current stock; contact the dealer for what is available.",

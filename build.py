@@ -103,6 +103,7 @@ class Site:
 
     def kind_label(self, kind):
         T = self.T
+        if kind == "restoration": return T["kind_restoration"]
         return T["kind_both"] if "and" in kind else (T["kind_bows"] if kind == "bows" else T["kind_instruments"])
 
     # ---- page shell ----
@@ -241,6 +242,7 @@ class Site:
     <button data-group="kind" data-value="all" aria-pressed="true">{T['all_work']}</button>
     <button data-group="kind" data-value="instruments" aria-pressed="false">{T['instruments']}</button>
     <button data-group="kind" data-value="bows" aria-pressed="false">{T['bows']}</button>
+    <button data-group="kind" data-value="restoration" aria-pressed="false">{T['restoration']}</button>
   </div>
   <div class="grid">
 {grid}
